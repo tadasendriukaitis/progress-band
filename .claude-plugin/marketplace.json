@@ -1,0 +1,14 @@
+{
+  "name": "progress-band",
+  "owner": {
+    "name": "tadasendriukaitis"
+  },
+  "description": "Claude Code mod: a band above the prompt with task progress, time left, weekly and 5-hour usage and context fill",
+  "plugins": [
+    {
+      "name": "progress-band",
+      "source": "./progress-band",
+      "description": "A band above the prompt with task progress, time left, weekly and 5-hour usage and context fill"
+    }
+  ]
+}

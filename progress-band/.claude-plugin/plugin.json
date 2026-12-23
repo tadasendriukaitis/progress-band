@@ -1,0 +1,9 @@
+{
+  "name": "progress-band",
+  "version": "0.3.0",
+  "description": "A band above the prompt with task progress, time left, weekly and 5-hour usage and context fill",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "Tadas Endriukaitis"
+  }
+}
